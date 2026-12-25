@@ -1,1 +1,1 @@
-# lunar-lander
+# Reinforcement Learning Lab: LunarLander
